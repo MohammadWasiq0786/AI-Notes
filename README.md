@@ -31,3 +31,7 @@
 ### 15. **Linux**
 
 ### 16. **Docker**
+
+### 17. **Machine Learning**
+
+### 18. **Deep Learning**
