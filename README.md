@@ -35,3 +35,12 @@
 ### 17. **Machine Learning**
 
 ### 18. **Deep Learning**
+
+### 19. **Natural Language Processing (NLP)**
+
+### 20. **Transformer**
+
+### 21. **SQL**
+
+### 22. **Big Data**
+
